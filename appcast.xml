@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Katie</title>
+        <item>
+            <title>0.7.0</title>
+            <pubDate>Sat, 26 Dec 2026 16:06:35 +0530</pubDate>
+            <link>https://heykatie.ai</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Katie now updates itself. New versions show up here, or use Check for Updates… in Katie's menu.
+- After an update, Katie walks you through anything new or missing in setup.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/jt-bhaskar/katie-releases/main/dmg/Katie-0.7.0.dmg" length="54579323" type="application/octet-stream" sparkle:edSignature="pKHFn1DWsYoW3bcEaA8qHKq30l51CHpkuJdPUrdErfJijguGoUP+yCQc1T+Wn2iRB6W6b/2VYXMeP3klwSeVBw=="/>
+        </item>
+    </channel>
+</rss>

@@ -3,20 +3,13 @@
     <channel>
         <title>Katie</title>
         <item>
-            <title>0.8.0</title>
-            <pubDate>Sun, 27 Dec 2026 14:24:40 +0530</pubDate>
+            <title>0.8.1</title>
+            <pubDate>Thu, 31 Dec 2026 11:16:21 +0530</pubDate>
             <link>https://heykatie.ai</link>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- **Easier setup:** a card beside System Settings helps you add Katie to the permission lists. You can go back a step, or finish later.
-- **Results:** copy or share any result with its sources, search your tasks, and ask again about a lookup that has ended.
-- **Settings:** see who is signed in, check for updates, match your Mac's light or dark appearance, and turn off double-tap Control or the start and end sounds.
-- **Help:** "Forgot password?" on Sign In, and links to help, support, privacy and terms.
-- **Safer:** Katie refuses to open scripts and installers when opening files with an app on your Mac.
-- Clearer messages when something goes wrong, and many small fixes.
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/jt-bhaskar/katie-releases/main/dmg/Katie-0.8.0.dmg" length="55125103" type="application/octet-stream" sparkle:edSignature="vYUIDqYs2hhJim+lK/jmFCSrAEae1/ShBGNUoQbRx4HuZPLb+ijGgGNVzRfNRfe13Pkg7PeP8YbnDiusznW4Cg=="/>
+            <enclosure url="https://raw.githubusercontent.com/jt-bhaskar/katie-releases/main/dmg/Katie-0.8.1.dmg" length="55127225" type="application/octet-stream" sparkle:edSignature="aybbzF/x5HXM1n+ftroaXlaNtg/kMxi3e+5R3ksTy5CXQflAgDp7mHg8NujtE/OrKWIwt2tyI0P7E6ivN7prBA=="/>
         </item>
     </channel>
 </rss>
